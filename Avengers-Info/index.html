@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Map (Avengers)</title>
+
+    <!-- image-map-resizer library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/image-map-resizer/1.0.10/js/imageMapResizer.min.js"></script>
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <h1>- The Original Avengers -</h1>
+    <p class="instruction">Click on an Avenger to know more about them.</p>
+
+    <img
+      class="banner-image"
+      src="https://i.pinimg.com/originals/50/d2/31/50d2313a4dfc6b143e5d3aa0fda01285.jpg"
+      alt="original 6 Avengers image"
+      usemap="#avengers-map"
+    />
+
+    <map name="avengers-map">
+      <!-- First row -->
+      <area
+        alt="captain-america"
+        title="captain-america"
+        href="#avenger-info"
+        coords="0,0,249,333"
+        shape="rect"
+        onclick="
+          handleAvengerClick('captain-america');
+          return false;
+        "
+      />
+
+      <area
+        alt="black-widow"
+        title="black-widow"
+        href="#avenger-info"
+        coords="250,0,499,333"
+        shape="rect"
+        onclick="
+          handleAvengerClick('black-widow');
+          return false;
+        "
+      />
+
+      <area
+        alt="thor"
+        title="thor"
+        href="#avenger-info"
+        coords="500,0,749,333"
+        shape="rect"
+        onclick="
+          handleAvengerClick('thor');
+          return false;
+        "
+      />
+
+      <!-- Second row -->
+      <area
+        alt="iron-man"
+        title="iron-man"
+        href="#avenger-info"
+        coords="0,334,249,667"
+        shape="rect"
+        onclick="
+          handleAvengerClick('iron-man');
+          return false;
+        "
+      />
+
+      <area
+        alt="hawkeye"
+        title="hawkeye"
+        href="#avenger-info"
+        coords="250,334,499,667"
+        shape="rect"
+        onclick="
+          handleAvengerClick('hawkeye');
+          return false;
+        "
+      />
+
+      <area
+        alt="hulk"
+        title="hulk"
+        href="#avenger-info"
+        coords="500,334,749,667"
+        shape="rect"
+        onclick="
+          handleAvengerClick('hulk');
+          return false;
+        "
+      />
+    </map>
+
+    <div id="avenger-info" class="avenger-info">
+      <span class="empty-card-message"
+        >Your selected Avenger's details will show up here.</span
+      >
+    </div>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
